@@ -1,6 +1,6 @@
-package com.example.mixin;
+package com.github.tofzcsgo.toffus.mixin;
 
-import com.example.Config;
+import com.github.tofzcsgo.toffus.Config;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.*;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;

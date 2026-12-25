@@ -1,4 +1,4 @@
-package com.example;
+package com.github.tofzcsgo.toffus;
 
 import net.minecraft.client.Minecraft;
 import java.io.*;

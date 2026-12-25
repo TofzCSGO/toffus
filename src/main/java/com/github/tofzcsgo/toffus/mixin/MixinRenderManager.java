@@ -1,6 +1,6 @@
-package com.example.mixin;
+package com.github.tofzcsgo.toffus.mixin;
 
-import com.example.TurboEntities;
+import com.github.tofzcsgo.toffus.TurboEntities;
 import net.minecraft.client.renderer.culling.ICamera;
 import net.minecraft.client.renderer.entity.RenderManager;
 import net.minecraft.entity.Entity;

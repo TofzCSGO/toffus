@@ -1,4 +1,4 @@
-package com.example;
+package com.github.tofzcsgo.toffus;
 
 import net.minecraft.client.gui.*;
 import org.lwjgl.input.Mouse;
